@@ -8,3 +8,5 @@ install/
 hyperfine/
 log.STABLE/
 install/
+lop-env.local
+*.o
