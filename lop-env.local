@@ -1,0 +1,10 @@
+# SITE-LOCAL machine configuration - NEVER COMMIT (gitignored)
+export LOP_HOST="Harithamma-D@fxcomp9-01.dev.fyre.ibm.com"
+export LOP_CARGO="/home/Harithamma-D/.rustup/toolchains/1.86.0-powerpc64le-unknown-linux-gnu/bin/cargo"
+export LOP_CARGO_HOME_BIN="/home/Harithamma-D/.rustup/toolchains/1.86.0-powerpc64le-unknown-linux-gnu/bin"
+export LOP_PYTHON="/home/haritha/install_test/usr/lpp/IBM/python/v3r15/pyz/bin/python3"
+export LIBONIG_A="/home/haritha/zopen_23may/zopen/usr/local/zopen/oniguruma/oniguruma-v6.9.10.20250602_111030.zos/lib/libonig.a"
+# zopen-build resets PATH for the build env, so `clang`/`clang++` may not
+# resolve there - set the absolute paths as env vars instead
+export ZOS_CLANG="/home/haritha/install_test/usr/lpp/IBM/oelcpp/v3r0/bin/clang"
+export ZOS_CLANGXX="/home/haritha/install_test/usr/lpp/IBM/oelcpp/v3r0/bin/clang++"
